@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="105.54264525873806" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="105.54264525873806" y="0" width="79.42287371080681" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="184.9655189695449" y="0" width="73.38032678391761" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="258.34584575346247" y="0" width="73.22203823688199" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="331.56788399034446" y="0" width="66.37353707602921" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="397.94142106637366" y="0" width="29.814440306079415" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="427.75586137245307" y="0" width="20.984759346503758" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="448.74062071895685" y="0" width="11.259379281043165" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="105.49086230836095" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="105.49086230836095" y="0" width="79.38390604311105" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="184.874768351472" y="0" width="73.39215739330862" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="258.2669257447806" y="0" width="73.186112918133" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="331.4530386629136" y="0" width="66.51883053469187" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="397.9718691976055" y="0" width="29.799812288379968" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="427.7716814859855" y="0" width="20.974463482218273" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="448.74614496820374" y="0" width="11.253855031796256" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                             </div>
                             <small>
                                 <div>1.03 MB</div>
-                                <div>22.94%</div>
+                                <div>22.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -64,8 +64,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>644 kB</div>
-                                <div>14.43%</div>
+                                <div>646 kB</div>
+                                <div>14.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>771 kB</div>
-                                <div>17.27%</div>
+                                <div>17.26%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -103,7 +103,7 @@
                             </div>
                             <small>
                                 <div>711 kB</div>
-                                <div>15.92%</div>
+                                <div>15.91%</div>
                             </small>
                         </div>
                         <div class="field language details">
